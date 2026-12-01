@@ -665,6 +665,7 @@ The **Stripe CLI** (`stripe listen --forward-to localhost:3000/api/webhook`) for
 | [Ray.so](https://ray.so) | Free code-to-image generator with customizable syntax themes | Documentation & social code snippets |
 | [SVGOMG](https://svgomg.net) | Free open-source SVGO optimizer | Minimizing SVG asset sizes |
 | [Favicon.io](https://favicon.io) | Free favicon generator from emoji, text, or image | Generating complete ICO, PNG, and manifest assets |
+| [Kite](https://kite.new) | Free plan: unlimited editors, 3 files, 200 AI-agent actions/day, no credit card | UI design and mockups your AI agents can edit via MCP |
 
 ---
 
