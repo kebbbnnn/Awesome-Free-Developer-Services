@@ -230,6 +230,7 @@ Cloudflare's free ecosystem is particularly useful because DNS/CDN/DDoS protecti
 | [Healthchecks.io](https://healthchecks.io)                  | Free cron monitoring                               |
 | [Oh Dear](https://ohdear.app)                               | Free/limited options                               |
 | [Freshping](https://www.freshworks.com/website-monitoring/) | Free monitoring                                    |
+| [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) | 10 monitors at 5-minute intervals and one status page. Free forever, no card required. |
 
 UptimeRobot currently offers **50 monitors**, HTTP/port/ping/keyword/API/UDP/DNS/SSL monitoring and a 5-minute interval on its $0 plan, with no credit card required.
 
