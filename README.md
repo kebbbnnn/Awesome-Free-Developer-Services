@@ -1077,6 +1077,7 @@ Please **do not submit services that only offer a short free trial** unless they
 * [free-services-dev](https://github.com/servicosgratis/free-services-dev) — Free developer services
 * [Free Developer Tools](https://github.com/mathewlewallen/awesome-free-tools) — Free developer-friendly tools
 * [Free Developer Resources](https://github.com/papanito/free-dev-resources) — XaaS resources
+* [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) — Free tiers of 95 LLM API providers, with rate limits, card requirement and the date each entry was last checked
 
 The established `free-for.dev` project is a particularly useful reference point: it restricts inclusion to services with a free tier rather than merely a temporary trial and has accumulated contributions from a large developer community.
 
