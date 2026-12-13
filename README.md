@@ -373,6 +373,7 @@ Resend currently offers **3,000 emails/month**, with a 100-email/day limit on it
 | [Microsoft Clarity](https://clarity.microsoft.com)                    | Free                    |
 | [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) | Free                    |
 | [Vercel Web Analytics](https://vercel.com/docs/analytics)             | Free allowance          |
+| [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics/pricing) | 10,000 page views and events per month, 1 website, 30 days of retention |
 
 ---
 
