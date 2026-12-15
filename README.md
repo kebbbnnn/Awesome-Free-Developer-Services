@@ -269,6 +269,7 @@ UptimeRobot currently offers **50 monitors**, HTTP/port/ping/keyword/API/UDP/DNS
 
 | Service                                   | Free Tier                                                 |
 | ----------------------------------------- | --------------------------------------------------------- |
+| [FairValid](https://fairvalid.com) | 300 shared credits/month for eligible workspaces; email verification via web/API/MCP, one credit per completed Valid/Invalid check, unresolved Unknown/catch-all no net charge; account required, card requirement not stated on public pricing, optional paid top-ups; verified 2026-12-11 ([pricing](https://fairvalid.com/pricing)) |
 | [Resend](https://resend.com)              | 3,000 emails/month (100 emails/day)                       |
 | [Plunk](https://useplunk.com)             | 3,000 emails/month free, open-source transactional platform|
 | [Brevo](https://www.brevo.com)            | Free daily email allowance (300 emails/day)               |
