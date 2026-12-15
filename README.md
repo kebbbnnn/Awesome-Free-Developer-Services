@@ -725,6 +725,7 @@ The **Stripe CLI** (`stripe listen --forward-to localhost:3000/api/webhook`) for
 | [OpenStreetMap](https://www.openstreetmap.org)          | Global geographic map data                                 |
 | [Unsplash API](https://unsplash.com/developers)         | High-resolution photography (50 req/hour free)             |
 | [Open Food Facts](https://world.openfoodfacts.org/data) | Open database of food barcodes and ingredients             |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Medical search, knowledge graph & 37 clinical calculators (OpenAPI 3.1 + Remote MCP, no API key required) |
 | [PokéAPI](https://pokeapi.co)                           | Pokémon data & sprites                                     |
 | [Jikan](https://jikan.moe)                              | Unofficial MyAnimeList REST API                            |
 | [TMDB](https://www.themoviedb.org)                      | Movie, TV, and actor metadata                              |
