@@ -281,6 +281,7 @@ UptimeRobot currently offers **50 monitors**, HTTP/port/ping/keyword/API/UDP/DNS
 | [Amazon SES](https://aws.amazon.com/ses/) | Limited free allowance under certain conditions           |
 | [SendGrid](https://sendgrid.com)          | Free/trial options vary                                   |
 | [Mailgun](https://www.mailgun.com)        | Trial/free options vary                                   |
+| [Email Validation LLC free email checker](https://email-validation.org/email-checker/) | Check individual addresses without signing up, up to 5 checks per network per day (browser only; not a free API tier) |
 
 Resend currently offers **3,000 emails/month**, with a 100-email/day limit on its Free plan.
 
