@@ -669,6 +669,7 @@ The **Stripe CLI** (`stripe listen --forward-to localhost:3000/api/webhook`) for
 | [SVGOMG](https://svgomg.net) | Free open-source SVGO optimizer | Minimizing SVG asset sizes |
 | [Favicon.io](https://favicon.io) | Free favicon generator from emoji, text, or image | Generating complete ICO, PNG, and manifest assets |
 | [Kite](https://kite.new) | Free plan: unlimited editors, 3 files, 200 AI-agent actions/day, no credit card | UI design and mockups your AI agents can edit via MCP |
+| [SpokesX Video Tools](https://www.spokesx.com/tools) | Free forever: 9+ browser-local utilities, unlimited runs, no account or credit card | Validating 9:16 demo video safe zones, spoken script timing, and WebVTT/SRT subtitle readability |
 
 ---
 
