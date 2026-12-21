@@ -375,6 +375,7 @@ Resend currently offers **3,000 emails/month**, with a 100-email/day limit on it
 | [Microsoft Clarity](https://clarity.microsoft.com)                    | Free                    |
 | [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) | Free                    |
 | [Vercel Web Analytics](https://vercel.com/docs/analytics)             | Free allowance          |
+| [A7s Analytics (A7s.ai)](https://a7s.ai/) | $0 permanent free tier, no credit card required: 100K human PV/month (AI/bot visits & custom events unbilled, 1M/mo fair-use cap each), 5 sites, 1 seat, 30-day raw retention (daily totals kept forever), 100 MCP/API queries/month, 1 funnel/site, 1 free workspace/account; payment revenue connectors require paid plans; verified 2026-12-22 ([limits](https://a7s.ai/docs/plans-and-limits)) |
 
 ---
 
