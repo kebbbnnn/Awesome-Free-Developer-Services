@@ -228,6 +228,7 @@ Cloudflare's free ecosystem is particularly useful because DNS/CDN/DDoS protecti
 | [Pingdom](https://www.pingdom.com)                          | Limited trial/free options may vary                |
 | [Cronitor](https://cronitor.io)                             | Free cron monitoring                               |
 | [Healthchecks.io](https://healthchecks.io)                  | Free cron monitoring                               |
+| [12happy](https://www.12hpy.com/?utm_source=awesome-free-developer-services) | 50 monitors, 5-minute interval, 1 status page, commercial use allowed |
 | [Oh Dear](https://ohdear.app)                               | Free/limited options                               |
 | [Freshping](https://www.freshworks.com/website-monitoring/) | Free monitoring                                    |
 
