@@ -423,6 +423,7 @@ Resend currently offers **3,000 emails/month**, with a 100-email/day limit on it
 | [Drone CI](https://www.drone.io)                      | Open source                               |
 | [Woodpecker CI](https://woodpecker-ci.org)            | Open source                               |
 | [Act](https://github.com/nektos/act)                  | Run GitHub Actions locally                |
+| [Zipline](https://zipline.fast)                       | 12,000 vCPU-minutes/month for GitHub Actions |
 
 ---
 
