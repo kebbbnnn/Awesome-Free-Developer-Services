@@ -283,6 +283,7 @@ UptimeRobot currently offers **50 monitors**, HTTP/port/ping/keyword/API/UDP/DNS
 | [SendGrid](https://sendgrid.com)          | Free/trial options vary                                   |
 | [Mailgun](https://www.mailgun.com)        | Trial/free options vary                                   |
 | [Email Validation LLC free email checker](https://email-validation.org/email-checker/) | Check individual addresses without signing up, up to 5 checks per network per day (browser only; not a free API tier) |
+| [EasyLeadCloud MX Email Checker](https://easyleadcloud.com/tools/mx-email-checker) | Free DNS MX, SPF, and DMARC verification via browser or MIT-licensed zero-dependency Node.js CLI/MCP ([GitHub](https://github.com/zestifym1771-sketch/easyleadcloud-mx-check)); no account or credit card required; verified 2026-12-29 |
 
 Resend currently offers **3,000 emails/month**, with a 100-email/day limit on its Free plan.
 
