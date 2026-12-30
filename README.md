@@ -724,6 +724,7 @@ The **Stripe CLI** (`stripe listen --forward-to localhost:3000/api/webhook`) for
 | [Nager.Date](https://date.nager.at)                     | Public holidays worldwide                                  |
 | [Open Library](https://openlibrary.org/developers/api)  | Book metadata and covers                                   |
 | [OpenAlex](https://openalex.org)                        | Scientific papers & scholarly data                         |
+| [Altworthy MCP](https://altworthy.com/agents) | Software alternatives, owners and licenses. Free lookups without a key or card, up to 1,000 product results per person or address per day. Verified 2026-12-30. |
 | [Crossref](https://www.crossref.org)                    | Academic DOI metadata                                      |
 | [NASA APIs](https://api.nasa.gov)                       | Astronomy images, Mars rovers, asteroid data               |
 | [OpenStreetMap](https://www.openstreetmap.org)          | Global geographic map data                                 |
