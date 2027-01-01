@@ -456,6 +456,7 @@ Free AI quotas change particularly often, so verify current limits before buildi
 | [Voyage AI](https://www.voyageai.com)                                   | First 200M tokens free for high-accuracy embeddings        |
 | [Hugging Face](https://huggingface.co)                                 | Free serverless inference API                              |
 | [Mistral](https://mistral.ai)                                          | Free developer API tier (Le Chat & Mistral models)         |
+| [BuildItOmi Arka API](https://arka.builditomi.com/docs)                | 10M free tokens once per account, no card, OpenAI-compatible |
 | [Cohere](https://cohere.com)                                           | Developer trial API key for testing                        |
 | [Together AI](https://www.together.ai)                                 | Free trial credits                                         |
 | [Ollama](https://ollama.com)                                           | Local models                                               |
