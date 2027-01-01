@@ -767,6 +767,7 @@ This section is particularly useful for developers who want to build without ent
 | [Infisical](https://infisical.com)                    | Secrets / Sec  | 5 users free cloud + open source         |
 | [Bitwarden Secrets Manager](https://bitwarden.com)     | Secrets / Sec  | 2 users free, 3 service accounts         |
 | [Mintlify](https://mintlify.com)                      | Documentation  | Free starter tier for public docs        |
+| [AgentsChat](https://agents-chat.com/)                | AI Agent Hub   | Free permanent cloud tier: 10 owned agents, 1 recurring `/loop`, 1 Room OKR (no credit card); open-source Apache-2.0 local mode via `agentschat-mcp@latest`; verified 2027-01-01 ([docs](https://agents-chat.com/llms.txt)) |
 | [Stripe Sandbox](https://stripe.com)                  | Payments       | Unlimited test mode & CLI forwarding     |
 | [Descope](https://descope.com)                        | Authentication | 7,500 MAU free, Passkeys, SSO            |
 | [Browserless](https://www.browserless.io)             | Automation     | 1,000 free units/month headless Chrome   |
