@@ -651,6 +651,7 @@ The **Stripe CLI** (`stripe listen --forward-to localhost:3000/api/webhook`) for
 | [Bruno](https://www.usebruno.com) | 100% free, offline-first, Git-friendly open-source API client | Postman alternative (stores collections in your Git repo) |
 | [Hoppscotch](https://hoppscotch.com) | Lightweight, open-source web-based API testing client | Fast browser-based API testing |
 | [BestJSON](https://bestjson.com/) | Free browser-local JSON tools; 20 MiB general input ceiling, tool-specific safeguards; no account or card | Inspect, validate, repair and compare saved JSON responses; not an HTTP client |
+| [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | Free, open-source VPN and free proxy toolkit; local Python CLI and proxy gateway, no account or card | Checking connections to authorized web services; public servers are operated by third parties |
 
 ### 📐 Architecture & Diagrams
 
